@@ -1,0 +1,6 @@
+/lib
+*.tar
+*.tif
+*.tiff
+data/
+usgs_downloads/
